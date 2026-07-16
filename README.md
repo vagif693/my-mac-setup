@@ -1,5 +1,4 @@
 
-![terminal](screenshots/preview1.png)
 
 ![desktop terminal](screenshots/preview2.png)
 # my-mac-setup
