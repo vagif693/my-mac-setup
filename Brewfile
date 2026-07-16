@@ -1,0 +1,15 @@
+# Brewfile — install everything with: brew bundle
+brew "starship"
+brew "fastfetch"
+brew "btop"
+brew "cava"
+brew "cmatrix"
+brew "cbonsai"
+brew "pipes-sh"
+brew "chafa"
+brew "ffmpeg"
+brew "tty-clock"
+
+cask "ghostty"
+cask "font-jetbrains-mono-nerd-font"
+cask "ubersicht"
