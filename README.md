@@ -1,10 +1,13 @@
+
+![terminal](screenshots/preview1.png)
+
+![desktop terminal](screenshots/preview2.png)
 # my-mac-setup
 
 A Catppuccin Mocha **macOS "rice"** — a cohesive, animated terminal + desktop setup, inspired by the Arch Linux [Hyprland + EWW rice by Monasm](https://github.com/Mon4sm/monasm-dots).
 
 > **Note:** Hyprland and EWW are Linux-only and can't run on macOS. This repo is a *reinterpretation* of that aesthetic using macOS-native equivalents — Ghostty instead of a Wayland terminal, and Übersicht instead of EWW for desktop widgets. You get the look and the animated widgets; the one thing macOS can't reproduce is Hyprland's window-tiling animations.
 
-<!-- Add your own screenshot at screenshots/preview.png -->
 
 ## What's inside
 
